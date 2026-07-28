@@ -1,0 +1,8 @@
+.git
+.gitignore
+__pycache__
+*.pyc
+*.pyo
+.DS_Store
+capcut_auto_runs
+data
